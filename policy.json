@@ -1,0 +1,14 @@
+{
+  "v": 2,
+  "payload": "eyJzZXEiOjEsInRyaWFsX2xpbWl0IjoyMCwiYmxvY2tfa2V5bGVzcyI6ZmFsc2UsImJsb2NrX3YxX2tleXMiOnRydWUsIm1pbl9pc3N1ZWQiOiIiLCJyZXZva2VkX2p0aXMiOlsiVE9LOjI0ZjUxMjRhOTZkMGRkMzIiXSwicmV2b2tlZF9kZXZpY2VzIjpbXSwibm90aWNlIjoiIiwidXBkYXRlZF9hdCI6IjIwMjYtMTItMDhUMTk6MjE6MTlaIn0",
+  "sig": "moHCy39ro6iJEddPkpzRDKUfIZNDK2Ja46pRxRuGukJRSpjtNzO_jmD-FBTmR7TrU7d1UoHNrEw2hCjK4oDND-PfleNAy4uzVgkpuDAcI-pJ0tfVK4YYnPllpGRhltNeWyHdjW7c8OW3eWeond5yeh5zuObE8BFIcMT6fTe5qNJuH6JjDm85Pq8W62lkDfYa2k53tYhCk3vBF5ucZ2P0oHM32LfCJ50_XxAM_pGacJ5SjeVLwcbvY6UzCNbFM6VvqVzlP-kVqwIRnVzZooDVv86-13J2-HmL-91KFZApS8w3g_NQ7YpmQ3rLbEXfCAvCfk8wayORHjrKx-QM3C5Xzg",
+  "meta": {
+    "seq": 1,
+    "trial_limit": 20,
+    "block_keyless": false,
+    "block_v1_keys": true,
+    "revoked_count": 1,
+    "revoked_devices_count": 0,
+    "updated_at": "2026-12-08T19:21:19Z"
+  }
+}
